@@ -3,7 +3,8 @@
    · estado: 'PE' | 'PB' | 'AL'   ·   use '#' se ainda não houver link
    · latitude/longitude: no Google Maps, clique com o botão direito em cima da loja e clique nos números
      que aparecem (eles são copiados). Ex.: [-8.08598, -34.89414]
-   · endereço no formato 'Rua, número - Bairro, Cidade' (o que vem depois do último ' - ' aparece como bairro e cidade) */
+   · endereço no formato 'Rua, número - Bairro, Cidade' (o que vem depois do último ' - ' aparece como bairro e cidade)
+   · loja nova ou nome trocado: ajuste também o telefone dela em telefones.ts (página da equipe) */
 
 export type UF = 'PE' | 'PB' | 'AL'
 

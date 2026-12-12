@@ -773,6 +773,44 @@
   .vagas-escuro :focus-visible {
     outline-color: #fff;
   }
+
+  /* página de telefones (src/telefones): o logo do topo em tamanho menor, com o mesmo anel nas 4 cores girando */
+  .logo-mini {
+    position: relative;
+    width: 104px;
+    height: 104px;
+    margin: 0 auto;
+  }
+  .logo-mini-halo,
+  .logo-mini-anel {
+    position: absolute;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, #ff7bac, #718fb1, #f89d13, #a1c63d, #ff7bac);
+    animation: anel-gira 16s linear infinite;
+  }
+  .logo-mini-halo {
+    inset: -8px;
+    filter: blur(14px);
+    opacity: 0.55;
+  }
+  .logo-mini-anel {
+    inset: 0;
+  }
+  .logo-mini-disco {
+    position: absolute;
+    inset: 6px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 12px 28px -16px rgba(28, 35, 64, 0.55);
+  }
+  /* mesma proporção do logo da abertura (59 px num disco de 150) */
+  .logo-mini-disco img {
+    display: block;
+    width: 36px;
+    height: auto;
+  }
 }
 
 @media (max-width: 370px) {

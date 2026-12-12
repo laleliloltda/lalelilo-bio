@@ -16,8 +16,8 @@ if (saida('git status --porcelain'))
 rodar('npm run lint')
 rodar('npm test')
 rodar('npm run build')
-if (!existsSync('dist/index.html') || !existsSync('dist/CNAME'))
-  throw new Error('dist incompleto (falta index.html ou CNAME)')
+if (!existsSync('dist/index.html') || !existsSync('dist/telefones/index.html') || !existsSync('dist/CNAME'))
+  throw new Error('dist incompleto (falta index.html, telefones/index.html ou CNAME)')
 
 const pasta = mkdtempSync(join(tmpdir(), 'bio-pages-'))
 try {
