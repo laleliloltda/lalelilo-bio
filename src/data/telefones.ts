@@ -3,7 +3,7 @@
    · a chave é o nome da loja igual ao de lojas.ts: loja nova lá precisa do telefone aqui (o teste acusa)
    · mudou um número? troque aqui e em ATUALIZADO_EM */
 
-export const ATUALIZADO_EM = '12/12/2026'
+export const ATUALIZADO_EM = '18/12/2026'
 
 // prettier-ignore
 export const TELEFONES: Record<string, string> = {
@@ -27,7 +27,7 @@ export const TELEFONES: Record<string, string> = {
   'Piedade': '81 99757-0412',
   'Recife Outlet': '81 98182-7611',
   'São Lourenço': '81 99812-2560',
-  'Serra Talhada': '87 99960-4316',
+  'Serra Talhada': '87 99957-0662',
   'Surubim': '81 98734-3343',
   'Shopping Boa Vista': '81 99935-0658',
   'Shopping Camará': '81 99935-0641',

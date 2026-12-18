@@ -43,7 +43,7 @@ const LINHAS: Linha[] = [
   ['PE','Piedade','https://api.whatsapp.com/send?phone=5581997570412&text=Ol%C3%A1,%20gostaria%20de%20ver%20os%20modelos%20dispon%C3%ADveis!','https://chat.whatsapp.com/GmgOH6fG38tAkJtvE8Fotv',[-8.15417,-34.91986],'Av. Zequinha Barreto, 412-A - Piedade, Jaboatão dos Guararapes'],
   ['PE','Recife Outlet','https://wa.me/5581981827611','https://chat.whatsapp.com/I12LFWchpqYGxS4lTT4smm?s=cl&p=i&mlu=4&ilr=4&iam=2',[-8.09576,-35.06797],'Rodovia Luiz Gonzaga (BR-232) - Pedreiras, Moreno'],
   ['PE','São Lourenço','https://wa.link/zfm7vd','https://chat.whatsapp.com/IFZz4eefxXJFoxkdTyXpMj',[-7.99617,-35.03770],'Av. Dr. Francisco Correia, 560 - Centro, São Lourenço da Mata'],
-  ['PE','Serra Talhada','https://wa.link/2fxmmz','https://chat.whatsapp.com/Jf6x8NGKUYvDNqAK8iysIe',[-7.99168,-38.29992],'Praça Dr. Sérgio Magalhães, 828 - Centro, Serra Talhada'],
+  ['PE','Serra Talhada','https://api.whatsapp.com/send?phone=5587999570662&text=Ol%C3%A1%2C%20Lalelilo%20Serra%20Talhada.%20Gostaria%20de%20fazer%20um%20pedido!','https://chat.whatsapp.com/Jf6x8NGKUYvDNqAK8iysIe',[-7.99168,-38.29992],'Praça Dr. Sérgio Magalhães, 828 - Centro, Serra Talhada'],
   ['PE','Surubim','https://wa.me/5581987343343','https://chat.whatsapp.com/LcBcocKCurZ9HJajFCuvtg?s=qt&p=i&mlu=4&ilr=4',[-7.83671,-35.75954],'R. Quinze de Novembro, 63 - Centro, Surubim'],
   ['PE','Shopping Boa Vista','http://wa.link/vez3ie','https://chat.whatsapp.com/DHDrsgzOwu25tyUFG7PXTN',[-8.06007,-34.88798],'R. do Giriquiti, 48 - Boa Vista, Recife'],
   ['PE','Shopping Camará','http://wa.link/me6cp9','https://chat.whatsapp.com/JYK01rkTQ3RGg6zABChiSw',[-8.01630,-34.97764],'R. Manoel Honorato da Costa, 555 - Vila da Fábrica, Camaragibe'],
